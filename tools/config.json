@@ -1,0 +1,33 @@
+{
+ "n": 3558,
+ "name": "Macro Photography Print Planner",
+ "function": "plans printing macro frames: megapixels needed, paper area, long-edge pixels and aspect ratio",
+ "palette": "#84cc16",
+ "layout": "bench",
+ "port": 35580,
+ "defaults": [
+  30.0,
+  20.0,
+  300.0,
+  5.0
+ ],
+ "result": [
+  8.37,
+  0.3,
+  3543.31,
+  1.5
+ ],
+ "inputs": [
+  "Print width (cm)",
+  "Print height (cm)",
+  "Resolution (DPI)",
+  "Copies"
+ ],
+ "outputs": [
+  "Megapixels needed",
+  "Paper area, all copies (m2)",
+  "Long-edge pixels",
+  "Aspect ratio (w/h)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"18\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"8\"/><path d=\"M60 34 #84cc1650 16 32 12 20 20 #84cc1628 34 44 40 60 38 M60 34 #84cc1670 16 88 12 100 20 #84cc1692 34 76 40 60 38 M60 70 V108\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"6\"/></svg>"
+}
