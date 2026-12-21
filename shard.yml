@@ -1,0 +1,10 @@
+name: ara3558
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Macro Photography Print Planner — plans printing macro frames: megapixels needed, paper area, long-edge pixels and aspect ratio (ARA 3558, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3558:
+    main: src/main.cr
